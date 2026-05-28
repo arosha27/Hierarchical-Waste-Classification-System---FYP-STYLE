@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# WasteVision AI — FastAPI Backend
+# requirements.txt
+#
+# Pin major versions for reproducibility.
+# Use `pip install -r requirements.txt` to install.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Web framework ──────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1     # ASGI server (includes websockets, httptools)
+gunicorn==23.0.0              # Production process manager (used in Docker)
+
+# ── Pydantic v2 + settings ────────────────────────────────────────────────
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# ── Deep learning ─────────────────────────────────────────────────────────
+# TensorFlow 2.x  — CPU build by default.
+# For GPU support replace with: tensorflow[and-cuda]==2.17.0
+tensorflow==2.17.0
+
+# ── Scientific / ML helpers ───────────────────────────────────────────────
+numpy==1.26.4
+scikit-learn==1.5.2           # StandardScaler used by feature_scaler.pkl
+joblib==1.4.2                 # Loads .pkl files saved with joblib.dump()
+Pillow==11.0.0                # Image loading and manipulation
+scipy==1.14.1                 # Dependency of scikit-learn
+
+# ── Multipart form handling (image uploads) ───────────────────────────────
+python-multipart==0.0.19
+
+# ── Logging helpers ────────────────────────────────────────────────────────
+# Standard library `logging` is used — no extra package needed.
+
+# ── Dev / testing (optional) ──────────────────────────────────────────────
+httpx==0.27.2                 # Used by FastAPI TestClient
+pytest==8.3.4
+pytest-asyncio==0.24.0

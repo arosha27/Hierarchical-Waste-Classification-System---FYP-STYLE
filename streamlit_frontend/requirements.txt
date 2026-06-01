@@ -1,28 +1,26 @@
 # ============================================================
 #  WasteVision AI — requirements.txt
-#  Streamlit Cloud deployment | Python 3.13
+#  Streamlit Cloud deployment | Python 3.12
 # ============================================================
- 
+
 # Core framework
 streamlit==1.45.1
- 
-# Deep learning — tensorflow-cpu (no GPU on Streamlit Cloud)
+
+# Deep learning
 tensorflow-cpu==2.16.2
- 
-# Numerical computing — cp313 pre-built wheels start at numpy 2.3.x
-numpy==2.3.5
- 
+
+# Numerical computing — must stay below 2.0 for tensorflow-cpu 2.16.x
+numpy==1.26.4
+
 # Image processing
 Pillow==10.4.0
- 
+
 # Visualisation (Grad-CAM heatmap overlay)
 matplotlib==3.9.4
- 
+
 # Model persistence
 joblib==1.4.2
 scikit-learn==1.5.2
- 
+
 # HDF5 weight loading (.weights.h5)
-# h5py 3.12.x/3.13.x Cython headers are incompatible with numpy 2.x → source build fails
-# h5py 3.16.0 is rebuilt against numpy 2.x Cython API and ships a cp313 pre-built wheel
-h5py==3.16.0
+h5py==3.11.0

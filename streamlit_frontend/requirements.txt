@@ -7,7 +7,7 @@
 streamlit==1.45.1
  
 # Deep learning — tensorflow-cpu (no GPU on Streamlit Cloud)
-tensorflow-cpu==2.18.0
+tensorflow-cpu==2.16.2
  
 # Numerical computing — cp313 pre-built wheels start at numpy 2.3.x
 numpy==2.3.5
